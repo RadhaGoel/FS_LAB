@@ -1,0 +1,6 @@
+// URL Shortening service: Build a url shrening service using express and mongodb.
+// -POST  /shortUrl Accept a lon url and return a shortend url
+// - GET /:shortId Redirect to the original url and increment access count 
+// - PATCH /:shortId Allow updating the long url or access count 
+
+// .catch(console.log(error));
